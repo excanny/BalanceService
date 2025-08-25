@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BalanceCalculator.Core", "BalanceCalculator\BalanceCalculator.Core.csproj", "{EF4C20D9-2CD6-4661-BF6D-1E2E8ECC1968}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BalanceCalculator.Client", "BalanceCalculator.Client\BalanceCalculator.Client.csproj", "{361F3B46-5D51-4434-80AD-B8165DDA29E1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EF4C20D9-2CD6-4661-BF6D-1E2E8ECC1968}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF4C20D9-2CD6-4661-BF6D-1E2E8ECC1968}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF4C20D9-2CD6-4661-BF6D-1E2E8ECC1968}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF4C20D9-2CD6-4661-BF6D-1E2E8ECC1968}.Release|Any CPU.Build.0 = Release|Any CPU
+		{361F3B46-5D51-4434-80AD-B8165DDA29E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{361F3B46-5D51-4434-80AD-B8165DDA29E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{361F3B46-5D51-4434-80AD-B8165DDA29E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{361F3B46-5D51-4434-80AD-B8165DDA29E1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {24E5F26D-A1E8-436D-A77A-55EC5E0B7FBD}
+	EndGlobalSection
+EndGlobal
